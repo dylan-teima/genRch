@@ -1,0 +1,14 @@
+^\.DS_Store$
+^\.Rprofile$
+^\.gitignore$
+^\.Rproj\.user$
+^genRch\.Rproj$
+^AI_USAGE\.md$
+^data-raw$
+^data/raw$
+^outputs$
+^paper$
+^planning$
+^renv$
+^renv\.lock$
+^scripts$

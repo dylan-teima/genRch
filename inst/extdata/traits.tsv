@@ -1,0 +1,4 @@
+trait_id	trait_label	include	selection_note
+MONDO_0005147	Type 1 diabetes mellitus	TRUE	Exact single-term match. Exclude subtype and combined phenotype records.
+MONDO_0008383	Rheumatoid arthritis	TRUE	Exact single-term match. Exclude subtype and combined phenotype records.
+MONDO_0007915	Systemic lupus erythematosus	TRUE	Exact single-term match. Exclude subtype and combined phenotype records.

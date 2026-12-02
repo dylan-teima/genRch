@@ -1,0 +1,4 @@
+trait_id	trait_label	include	selection_note
+TEST_0000001	Synthetic trait A	TRUE	Exact single-term match.
+TEST_0000002	Synthetic trait B	TRUE	Exact single-term match.
+TEST_0000003	Synthetic trait C	TRUE	Exact single-term match.

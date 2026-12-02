@@ -1,0 +1,21 @@
+Package: genRch
+Title: Compare Published Genetic Associations Across Traits
+Version: 0.1.0
+Authors@R: person("Dylan", "Teima", email = "dylan.teima@gwu.edu",
+    role = c("aut", "cre"))
+Description: Reads local NHGRI-EBI GWAS Catalog association tables and
+    compares qualifying variant identifiers across user-selected traits.
+    Preserves source records, counts distinct trait-variant memberships,
+    and visualizes overlap.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    ggplot2,
+    rlang
+Suggests:
+    roxygen2,
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
