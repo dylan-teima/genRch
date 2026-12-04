@@ -1,0 +1,8 @@
+SNPS	SNP_ID_CURRENT	P-VALUE	MAPPED_TRAIT	MAPPED_TRAIT_URI	STUDY ACCESSION	PUBMEDID	LINK	REPORTED GENE(S)	MAPPED_GENE
+rs101	101	1e-9	Synthetic trait A	https://example.invalid/traits/TEST_0000001	SYNTH001		https://example.invalid/studies/1		
+rs101	101	1e-9	Synthetic trait A	https://example.invalid/traits/TEST_0000001	SYNTH002		https://example.invalid/studies/2		
+rs101	101	2e-9	Synthetic trait B	https://example.invalid/traits/TEST_0000002	SYNTH003		https://example.invalid/studies/3		
+rs202	202	3e-9	Synthetic trait A	https://example.invalid/traits/TEST_0000001	SYNTH004		https://example.invalid/studies/4		
+rs202	202	4e-9	Synthetic trait C	https://example.invalid/traits/TEST_0000003	SYNTH005		https://example.invalid/studies/5		
+rs303	303	1e-6	Synthetic trait B	https://example.invalid/traits/TEST_0000002	SYNTH006		https://example.invalid/studies/6		
+rs404	404	5e-8	Synthetic trait C	https://example.invalid/traits/TEST_0000003	SYNTH007		https://example.invalid/studies/7		
