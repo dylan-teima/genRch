@@ -2,7 +2,9 @@
 
 export(filter_associations)
 export(overlap_counts)
+export(plot_overlap)
 export(read_associations)
 export(shared_variants)
 export(validate_associations)
 export(variant_membership)
+importFrom(rlang,.data)
