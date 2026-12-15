@@ -5,3 +5,6 @@
 .DS_Store
 /data/raw/
 /outputs/
+
+# RStudio project files
+*.Rproj
